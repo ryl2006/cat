@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="warmWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F4EF"/>
+      <stop offset="55%" stop-color="#EDE5D9"/>
+      <stop offset="100%" stop-color="#DFD2C2"/>
+    </linearGradient>
+    <linearGradient id="sunBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9EE" stop-opacity="0.88"/>
+      <stop offset="65%" stop-color="#E7C9A9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#B57C52" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="terracottaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C99168"/>
+      <stop offset="100%" stop-color="#9A633C"/>
+    </linearGradient>
+    <linearGradient id="espressoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3F3A"/>
+      <stop offset="100%" stop-color="#2C2623"/>
+    </linearGradient>
+    <linearGradient id="goldenHour" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3DFC8"/>
+      <stop offset="50%" stop-color="#D7A77E"/>
+      <stop offset="100%" stop-color="#6B4F3E"/>
+    </linearGradient>
+    <radialGradient id="softGlow" cx="68%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#E9D5BE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2C2623" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#EFE8DD"/>
+  <rect x="110" y="90" width="230" height="330" fill="#DFD2C2"/>
+  <rect x="400" y="90" width="290" height="240" fill="#FFFDF8"/>
+  <polygon points="400,90 690,90 800,600 220,600" fill="url(#sunBeam)"/>
+  <rect x="120" y="420" width="560" height="100" rx="4" fill="#B57C52" opacity="0.82"/>
+  <ellipse cx="220" cy="390" rx="22" ry="30" fill="#F7F4EF"/>
+  <path d="M220,360 Q245,305 275,280 M220,360 Q195,310 175,295" fill="none" stroke="#5D4C3F" stroke-width="3"/>
+</svg>

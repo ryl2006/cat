@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>拾光影像工作室｜職場形象照・情侶寫真・商業空間攝影</title>
+  <meta name="description" content="拾光影像工作室位於台北市大同區，專注於職場專業形象照、情侶生活感寫真與商業空間攝影，提供完整妝髮引導與透明報價服務。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="拾光影像工作室首頁">
+        <span class="brand-logo__zh">拾光影像工作室</span>
+        <span class="brand-logo__en">Shiguang Studio</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="主導覽列">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link" aria-current="page">首頁</a></li>
+          <li><a href="team.html" class="nav-link">專業團隊</a></li>
+          <li><a href="services.html" class="nav-link">服務項目</a></li>
+          <li><a href="contact.html" class="nav-link">聯絡方式</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary header-cta">預約檔期</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero 首屏：三大服務主題輪播 -->
+    <section class="hero-section" aria-label="三大主打攝影主題輪播">
+      <div class="container">
+        <div class="hero-carousel" id="hero-carousel" tabindex="0" aria-roledescription="carousel" aria-label="三大主打服務輪播">
+          <div class="hero-slides">
+            <article class="hero-slide is-active" aria-hidden="false">
+              <img src="img/hero-portrait.svg" alt="個人職人形象照於自然窗光下拍攝的溫潤質感肖像" class="hero-slide__img">
+              <div class="hero-slide__overlay">
+                <div class="hero-slide__content">
+                  <span class="hero-slide__tag">01 / 個人職人形象照</span>
+                  <h1 class="hero-slide__title">讓專業信任感，在自然光影裡鬆弛顯現</h1>
+                  <p class="hero-slide__desc">專為外商主管、業務顧問與創業者設計，含專業妝髮與現場動作引導，告別僵硬證件照感。</p>
+                  <div class="hero-slide__actions">
+                    <a href="services.html" class="btn btn--primary">查看服務方案</a>
+                    <a href="contact.html" class="btn btn--light-outline">預約拍攝檔期</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hero-slide" aria-hidden="true">
+              <img src="img/hero-couple.svg" alt="情侶生活感寫真於金黃夕陽光影下自然散步紀錄" class="hero-slide__img">
+              <div class="hero-slide__overlay">
+                <div class="hero-slide__content">
+                  <span class="hero-slide__tag">02 / 情侶生活感寫真</span>
+                  <h2 class="hero-slide__title">不擺拍的日常片刻，留存十年後的空氣與溫度</h2>
+                  <p class="hero-slide__desc">給不愛傳統制式婚紗的你們。提供穿搭建議與雙人自然妝髮，調色毛片全數交付。</p>
+                  <div class="hero-slide__actions">
+                    <a href="services.html" class="btn btn--primary">查看服務方案</a>
+                    <a href="contact.html" class="btn btn--light-outline">預約拍攝檔期</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hero-slide" aria-hidden="true">
+              <img src="img/hero-space.svg" alt="商業空間與獨立咖啡廳建築線條及午後採光攝影作品" class="hero-slide__img">
+              <div class="hero-slide__overlay">
+                <div class="hero-slide__content">
+                  <span class="hero-slide__tag">03 / 商業空間與品牌攝影</span>
+                  <h2 class="hero-slide__title">精準還原空間尺度與光線呼吸感</h2>
+                  <p class="hero-slide__desc">專為獨立咖啡廳、花藝香氛品牌與室內設計工作室打造，非營業時間淨空拍攝，含完整商業授權。</p>
+                  <div class="hero-slide__actions">
+                    <a href="services.html" class="btn btn--primary">查看服務方案</a>
+                    <a href="contact.html" class="btn btn--light-outline">索取商業報價</a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="hero-control hero-control--prev" aria-label="上一張主題">‹</button>
+          <button type="button" class="hero-control hero-control--next" aria-label="下一張主題">›</button>
+
+          <div class="hero-dots" role="tablist" aria-label="輪播指示器">
+            <button type="button" class="hero-dot is-active" role="tab" aria-selected="true" aria-label="職場形象照主題"></button>
+            <button type="button" class="hero-dot" role="tab" aria-selected="false" aria-label="情侶寫真主題"></button>
+            <button type="button" class="hero-dot" role="tab" aria-selected="false" aria-label="商業空間主題"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三大服務快速入口 -->
+    <section class="section" aria-labelledby="services-entry-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Core Services</span>
+          <h2 class="section-title" id="services-entry-title">透明報價與專屬團隊分工，為你定格最真實的狀態</h2>
+          <p class="section-desc">從個人職涯形象、情侶生活紀錄到品牌空間竣工攝影，每一場拍攝皆由主攝影師、資深妝髮與燈光後期團隊接力完成。</p>
+        </div>
+
+        <div class="service-entry-grid">
+          <article class="entry-card">
+            <div>
+              <p class="entry-card__num">01 / PERSONAL PORTRAIT</p>
+              <h3 class="entry-card__title">個人職人形象照</h3>
+              <p class="entry-card__desc">適合外商主管、國內業務、講師與創業者。1.5 小時含 1 套精緻自然妝髮與現場動作引導，交付 3 張高畫質精修。</p>
+            </div>
+            <div class="entry-card__footer">
+              <span class="entry-card__price">NT$ 4,800 / 人</span>
+              <a href="services.html#plan-portrait" class="entry-card__link">方案明細 →</a>
+            </div>
+          </article>
+
+          <article class="entry-card">
+            <div>
+              <p class="entry-card__num">02 / COUPLE STORY</p>
+              <h3 class="entry-card__title">情侶生活感寫真</h3>
+              <p class="entry-card__desc">適合紀念日與輕婚紗紀錄。2.5 小時含服裝穿搭建議與雙人自然妝髮，調色毛片全給＋15 張細膩精修。</p>
+            </div>
+            <div class="entry-card__footer">
+              <span class="entry-card__price">NT$ 8,500 起 / 組</span>
+              <a href="services.html#plan-couple" class="entry-card__link">方案明細 →</a>
+            </div>
+          </article>
+
+          <article class="entry-card">
+            <div>
+              <p class="entry-card__num">03 / COMMERCIAL SPACE</p>
+              <h3 class="entry-card__title">商業空間與品牌攝影</h3>
+              <p class="entry-card__desc">適合咖啡廳、花藝香氛品牌與室內設計工作室。非營業時間淨空半日拍攝，含燈光執導與 20 張商業級精修。</p>
+            </div>
+            <div class="entry-card__footer">
+              <span class="entry-card__price">NT$ 16,000 / 案</span>
+              <a href="services.html#plan-commercial" class="entry-card__link">方案明細 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 精選作品區：9 張作品 + 分類篩選 + 燈箱 -->
+    <section class="section section--alt" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="gallery-toolbar">
+          <div>
+            <span class="section-eyebrow">Selected Works</span>
+            <h2 class="section-title" id="portfolio-title">精選作品集</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="作品分類篩選">
+            <button type="button" class="filter-btn is-active" data-filter="all">全部</button>
+            <button type="button" class="filter-btn" data-filter="portrait">形象照</button>
+            <button type="button" class="filter-btn" data-filter="couple">情侶寫真</button>
+            <button type="button" class="filter-btn" data-filter="space">商業空間</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <article class="gallery-item" data-category="portrait">
+            <button type="button" class="gallery-trigger" data-title="外商科技顧問｜暖窗光個人形象" data-category-label="形象照">
+              <div class="gallery-item__media">
+                <img src="img/work-portrait-01.svg" alt="外商科技顧問於自然窗光下拍攝的個人形象照" class="gallery-item__img">
+              </div>
+              <div class="gallery-item__meta">
+                <h3 class="gallery-item__title">外商科技顧問｜暖窗光形象</h3>
+                <span class="gallery-item__cat">形象照</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-category="couple">
+            <button type="button" class="gallery-trigger" data-title="大稻埕午後｜金黃逆光散步紀實" data-category-label="情侶寫真">
+              <div class="gallery-item__media">
+                <img src="img/work-couple-01.svg" alt="情侶於大稻埕金黃夕陽光線中自然散步的寫真照片" class="gallery-item__img">
+              </div>
+              <div class="gallery-item__meta">
+                <h3 class="gallery-item__title">大稻埕午後｜逆光紀實</h3>
+                <span class="gallery-item__cat">情侶寫真</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-category="space">
+            <button type="button" class="gallery-trigger" data-title="木白咖啡實驗室｜拱門採光竣工案" data-category-label="商業空間">
+              <div class="gallery-item__media">
+                <img src="img/work-space-01.svg" alt="木白咖啡實驗室拱門與原木桌面的日光空間攝影" class="gallery-item__img">
+              </div>
+              <div class="gallery-item__meta">
+                <h3 class="gallery-item__title">木白咖啡實驗室｜空間竣工</h3>
+                <span class="gallery-item__cat">商業空間</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-category="portrait">
+            <button type="button" class="gallery-trigger" data-title="獨立品牌創辦人｜柔和暖棕肖像" data-category-label="形象照">
+              <div class="gallery-item__media">
+                <img src="img/work-portrait-02.svg" alt="獨立品牌創辦人穿著大地色服裝的溫柔質感肖像" class="gallery-item__img">
+              </div>
+              <div class="gallery-item__meta">
+                <h3 class="gallery-item__title">品牌創辦人｜柔和暖棕肖像</h3>
+                <span class="gallery-item__cat">形象照</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-category="couple">
+            <button type="button" class="gallery-trigger" data-title="自然光攝影棚｜棉麻便服雙人互動" data-category-label="情侶寫真">
+              <div class="gallery-item__media">
+                <img src="img/work-couple-02.svg" alt="情侶在自然光攝影棚內輕鬆對話互動的生活感寫真" class="gallery-item__img">
+              </div>
+              <div class="gallery-item__meta">
+                <h3 class="gallery-item__title">自然光棚拍｜棉麻便服紀錄</h3>
+                <span class="gallery-item__cat">情侶寫真</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-category="space">
+            <button type="button" class="gallery-trigger" data-title="森嶼花藝與香氛選物｜陳列與質感" data-category-label="商業空間">
+              <div class="gallery-item__media">
+                <img src="img/work-space-02.svg" alt="花藝與香氛選物店日光陳列與陶藝器皿商業空間照片" class="gallery-item__img">
+              </div>
+              <div class="gallery-item__meta">
+                <h3 class="gallery-item__title">森嶼花藝選物｜陳列視覺</h3>
+                <span class="gallery-item__cat">商業空間</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-category="portrait">
+            <button type="button" class="gallery-trigger" data-title="企業高階主管｜低調沉穩暗調棚拍" data-category-label="形象照">
+              <div class="gallery-item__media">
+                <img src="img/work-portrait-03.svg" alt="企業高階主管於深色背景低調布光下的沉穩形象照" class="gallery-item__img">
+              </div>
+              <div class="gallery-item__meta">
+                <h3 class="gallery-item__title">企業高階主管｜沉穩暗調棚拍</h3>
+                <span class="gallery-item__cat">形象照</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-category="couple">
+            <button type="button" class="gallery-trigger" data-title="五週年紀念｜微風海岸線輕婚紗" data-category-label="情侶寫真">
+              <div class="gallery-item__media">
+                <img src="img/work-couple-03.svg" alt="情侶五週年紀念日於海岸線自然光影下拍攝的輕婚紗" class="gallery-item__img">
+              </div>
+              <div class="gallery-item__meta">
+                <h3 class="gallery-item__title">五週年紀念｜海岸輕婚紗</h3>
+                <span class="gallery-item__cat">情侶寫真</span>
+              </div>
+            </button>
+          </article>
+
+          <article class="gallery-item" data-category="space">
+            <button type="button" class="gallery-trigger" data-title="初見室內設計｜極簡客廳光影尺度" data-category-label="商業空間">
+              <div class="gallery-item__media">
+                <img src="img/work-space-03.svg" alt="室內設計工作室極簡住宅客廳垂直線條與空間攝影" class="gallery-item__img">
+              </div>
+              <div class="gallery-item__meta">
+                <h3 class="gallery-item__title">初見室內設計｜極簡住宅案</h3>
+                <span class="gallery-item__cat">商業空間</span>
+              </div>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 服務數據亮點 -->
+    <section class="section" aria-labelledby="stats-title">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow">Track Record</span>
+          <h2 class="section-title" id="stats-title">用時間與穩定交付累積的專業信任</h2>
+          <p class="section-desc">每一組預約背後，都是團隊在前期溝通、現場引導與後期調色的嚴謹堅持。</p>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <p class="stat-card__value">8 年</p>
+            <p class="stat-card__label">商業與人像實戰經驗</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-card__value">650+ 組</p>
+            <p class="stat-card__label">累計服務個人與情侶客戶</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-card__value">98.5%</p>
+            <p class="stat-card__label">客戶滿意度與推薦評價</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-card__value">120+ 件</p>
+            <p class="stat-card__label">商業空間與品牌合作案例</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 標準化拍攝流程預覽 -->
+    <section class="section section--alt" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Standard Workflow</span>
+          <h2 class="section-title" id="process-title">四步驟標準化拍攝流程</h2>
+          <p class="section-desc">不必擔心不知道怎麼擺姿勢或流程不透明，從預約到交片，每一個節點都有清晰指引。</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-card__badge">STEP 01</span>
+            <h3 class="step-card__title">線上預約與需求對齊</h3>
+            <p class="step-card__desc">填寫預約諮詢表單確認檔期與預算，支付 30% 訂金後即保留團隊檔期並啟動一對一企劃溝通。</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__badge">STEP 02</span>
+            <h3 class="step-card__title">妝髮與風格定調</h3>
+            <p class="step-card__desc">造型師依拍攝場景與色系提供穿搭建議，開拍當日打造輕透原生肌妝感與自然髮絲線條。</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__badge">STEP 03</span>
+            <h3 class="step-card__title">現場光影引導拍攝</h3>
+            <p class="step-card__desc">主攝影師全程動作與情緒引導，燈光執導同步微調自然光層次，造型師現場即時跟妝微調。</p>
+          </article>
+          <article class="step-card">
+            <span class="step-card__badge">STEP 04</span>
+            <h3 class="step-card__title">調色精修準時交片</h3>
+            <p class="step-card__desc">依約定工作天數透過雲端交付調色毛片與細膩精修檔，並提供 2 次免費微調修改保障。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 底部轉換引導 -->
+    <section class="section" aria-label="立即預約引導">
+      <div class="container">
+        <div class="home-cta-banner">
+          <div>
+            <h2 class="home-cta-banner__title">準備好為你的職涯、愛情或空間留下理想影像了嗎？</h2>
+            <p class="home-cta-banner__desc">歡迎先瀏覽詳細方案定價與常見問題，或直接填寫預約諮詢單確認最近可拍攝檔期。</p>
+          </div>
+          <a href="contact.html" class="btn btn--primary">立即預約檔期</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 燈箱 Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+    <div class="lightbox__dialog">
+      <button type="button" class="lightbox__close" id="lightbox-close" aria-label="關閉放大預覽">×</button>
+      <img src="img/work-portrait-01.svg" alt="" class="lightbox__img" id="lightbox-img">
+      <div class="lightbox__caption">
+        <h3 class="lightbox__title" id="lightbox-title"></h3>
+        <span class="lightbox__category" id="lightbox-category"></span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">拾光影像工作室｜Shiguang Studio</p>
+          <p class="footer-text">台北市大同區／近捷運雙連站和中山站</p>
+          <p class="footer-text">週二至週日 10:00 – 19:00（週一公休｜外拍與商業專案依實際檔期彈性調整）</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">聯絡與社群</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@shiguang-studio.tw">官方 Email：hello@shiguang-studio.tw</a></li>
+            <li><span>Instagram：@shiguang.studio</span></li>
+            <li><span>LINE 官方帳號：@shiguang</span></li>
+            <li><a href="contact.html">前往線上預約諮詢表單 →</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">接案範圍與商業合作須知</h3>
+          <p class="footer-text"><strong>外縣市車馬費：</strong>桃園、新竹以南及宜花東地區，依高鐵標準車廂來回票價或自駕里程實報實銷酌收車馬費；若需跨夜拍攝，則另行報價住宿津貼。</p>
+          <p class="footer-text"><strong>商業合作與報帳：</strong>商業空間、品牌形象與企業團拍專案，皆可提供正式報價單、勞務報酬單或開立統一發票（稅外加 5%），歡迎行銷企劃與室內設計團隊來信索取完整服務簡介。</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 拾光影像工作室 Shiguang Studio. All Rights Reserved.</p>
+        <p>職場形象照・情侶寫真・商業空間攝影</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

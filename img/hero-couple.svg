@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="warmWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F4EF"/>
+      <stop offset="55%" stop-color="#EDE5D9"/>
+      <stop offset="100%" stop-color="#DFD2C2"/>
+    </linearGradient>
+    <linearGradient id="sunBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9EE" stop-opacity="0.88"/>
+      <stop offset="65%" stop-color="#E7C9A9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#B57C52" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="terracottaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C99168"/>
+      <stop offset="100%" stop-color="#9A633C"/>
+    </linearGradient>
+    <linearGradient id="espressoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3F3A"/>
+      <stop offset="100%" stop-color="#2C2623"/>
+    </linearGradient>
+    <linearGradient id="goldenHour" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3DFC8"/>
+      <stop offset="50%" stop-color="#D7A77E"/>
+      <stop offset="100%" stop-color="#6B4F3E"/>
+    </linearGradient>
+    <radialGradient id="softGlow" cx="68%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#E9D5BE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2C2623" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#goldenHour)"/>
+  <circle cx="1180" cy="240" r="320" fill="url(#softGlow)"/>
+  <path d="M0,900 L0,160 L1600,160 L1600,900 Z" fill="#F2E7D8" opacity="0.28"/>
+  <rect x="1180" y="100" width="90" height="800" fill="#5D473A" opacity="0.22"/>
+  <rect x="1420" y="100" width="90" height="800" fill="#5D473A" opacity="0.18"/>
+  <polygon points="0,740 1600,660 1600,900 0,900" fill="#4A392F" opacity="0.32"/>
+  <ellipse cx="975" cy="340" rx="46" ry="56" fill="#372E29"/>
+  <path d="M895,780 C900,560 925,420 975,420 C1025,420 1045,560 1040,780 Z" fill="#372E29"/>
+  <ellipse cx="1095" cy="365" rx="42" ry="52" fill="#5A463B"/>
+  <path d="M1025,780 C1030,570 1052,440 1095,440 C1142,440 1168,570 1175,780 Z" fill="url(#terracottaGrad)"/>
+  <path d="M1010,545 Q1045,565 1065,545" fill="none" stroke="#F7F4EF" stroke-width="4" opacity="0.45"/>
+</svg>

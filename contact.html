@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>聯絡方式與預約檔期｜拾光影像工作室</title>
+  <meta name="description" content="預約拾光影像工作室拍攝檔期：填寫線上諮詢表單（支援商業空間報價單與統一編號欄位），或透過 LINE @shiguang 與 Email hello@shiguang-studio.tw 聯繫。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="拾光影像工作室首頁">
+        <span class="brand-logo__zh">拾光影像工作室</span>
+        <span class="brand-logo__en">Shiguang Studio</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="主導覽列">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">首頁</a></li>
+          <li><a href="team.html" class="nav-link">專業團隊</a></li>
+          <li><a href="services.html" class="nav-link">服務項目</a></li>
+          <li><a href="contact.html" class="nav-link" aria-current="page">聯絡方式</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn--primary header-cta">預約檔期</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Booking &amp; Contact</span>
+        <h1 class="page-hero__title">預約檔期與專案諮詢</h1>
+        <p class="page-hero__lead">填寫下方預算與預計拍攝日期，送出後即可一鍵複製完整詢價摘要，快速貼至 LINE 官方帳號（@shiguang）或直接以 Email 寄送給我們。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="工作室資訊與預約表單">
+      <div class="container">
+        <div class="contact-layout">
+          <!-- 左側工作室資訊欄 -->
+          <aside class="contact-info-card">
+            <h2 class="contact-info-card__title">工作室資訊</h2>
+
+            <dl class="info-list">
+              <div>
+                <dt class="info-item__label">工作室位置</dt>
+                <dd class="info-item__value">台北市大同區／近捷運雙連站和中山站（採全預約制，確認檔期後提供詳細地址）</dd>
+              </div>
+              <div>
+                <dt class="info-item__label">營業時間</dt>
+                <dd class="info-item__value">週二至週日 10:00 – 19:00（週一公休｜外拍與商業專案依實際檔期彈性調整）</dd>
+              </div>
+              <div>
+                <dt class="info-item__label">LINE 官方帳號</dt>
+                <dd class="info-item__value">@shiguang（回覆速度最快，建議優先使用）</dd>
+              </div>
+              <div>
+                <dt class="info-item__label">官方 Email</dt>
+                <dd class="info-item__value"><a href="mailto:hello@shiguang-studio.tw">hello@shiguang-studio.tw</a></dd>
+              </div>
+              <div>
+                <dt class="info-item__label">Instagram</dt>
+                <dd class="info-item__value">@shiguang.studio</dd>
+              </div>
+            </dl>
+
+            <div class="info-highlight-box">
+              <p><strong>建議提前預約時程：</strong>個人形象照約 2 週～1 個月前；情侶寫真約 1～3 個月前；商業空間約 2 週～2 個月前。</p>
+              <p><strong>商業空間重要規範：</strong>為確保純粹光影與畫面品質，商業空間攝影一律安排於非營業時間（如店休日或開店前）淨空進行。</p>
+              <p><strong>車馬費與發票：</strong>雙北捷運可達／市區免車馬費；外縣市依高鐵或里程實報實銷。商業專案可開立三聯式統一發票（稅外加 5%）。</p>
+            </div>
+          </aside>
+
+          <!-- 右側動態諮詢表單 -->
+          <div class="contact-form-card">
+            <h2 class="contact-info-card__title">線上預約諮詢單</h2>
+
+            <form id="contact-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="client-name" class="form-label">聯絡人姓名<span class="form-required">*</span></label>
+                  <input type="text" id="client-name" name="clientName" class="form-control" placeholder="例如：林先生 / 陳小姐" required>
+                  <span class="form-error" id="error-name">請填寫您的稱呼或姓名</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="client-contact" class="form-label">聯絡方式（Email / 手機 / LINE ID）<span class="form-required">*</span></label>
+                  <input type="text" id="client-contact" name="clientContact" class="form-control" placeholder="例如：0912-345-678 或 LINE ID" required>
+                  <span class="form-error" id="error-contact">請提供有效的 Email、手機或 LINE ID</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="service-type" class="form-label">預約服務類別<span class="form-required">*</span></label>
+                  <select id="service-type" name="serviceType" class="form-control" required>
+                    <option value="">請選擇服務項目</option>
+                    <option value="個人職人形象照">個人職人形象照（NT$ 4,800 / 人）</option>
+                    <option value="情侶生活感寫真">情侶生活感寫真（NT$ 8,500 起 / 組）</option>
+                    <option value="商業空間與品牌攝影">商業空間與品牌攝影（NT$ 16,000 / 案）</option>
+                  </select>
+                  <span class="form-error" id="error-service">請選擇您欲諮詢的服務類別</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="budget-range" class="form-label">預算區間<span class="form-required">*</span></label>
+                  <select id="budget-range" name="budgetRange" class="form-control" required>
+                    <option value="">請選擇預算範圍</option>
+                    <option value="NT$ 3,500 – 6,500（個人形象照）">NT$ 3,500 – 6,500（個人形象照）</option>
+                    <option value="NT$ 8,500 – 15,000（情侶寫真）">NT$ 8,500 – 15,000（情侶寫真）</option>
+                    <option value="NT$ 15,000 – 30,000（商業空間／專案）">NT$ 15,000 – 30,000（商業空間／專案）</option>
+                    <option value="NT$ 30,000 以上（大型空間或客製專案）">NT$ 30,000 以上（大型空間或客製專案）</option>
+                  </select>
+                  <span class="form-error" id="error-budget">請選擇預計預算區間</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="shoot-date" class="form-label">預計拍攝日期<span class="form-required">*</span></label>
+                  <input type="date" id="shoot-date" name="shootDate" class="form-control" required>
+                  <span class="form-hint">僅可選擇今日（含）之後之日期</span>
+                  <span class="form-error" id="error-date">請選擇有效的預計拍攝日期（不可早於今日）</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="shoot-region" class="form-label">拍攝地區</label>
+                  <select id="shoot-region" name="shootRegion" class="form-control">
+                    <option value="台北市 / 新北市（免收車馬費）">台北市 / 新北市（免收車馬費）</option>
+                    <option value="桃園、新竹以南或宜花東（依規另計車馬費）">桃園、新竹以南或宜花東（依規另計車馬費）</option>
+                  </select>
+                </div>
+
+                <!-- 商業空間專用動態展開欄位 -->
+                <div class="commercial-fields" id="commercial-fields">
+                  <p class="commercial-fields__header">商業空間與企業請款資訊</p>
+                  <p class="commercial-fields__sub">提醒：商業空間攝影一律安排於非營業時間（店休日或開店前）淨空進行。</p>
+
+                  <div class="form-group">
+                    <label for="company-name" class="form-label">公司／品牌名稱<span class="form-required">*</span></label>
+                    <input type="text" id="company-name" name="companyName" class="form-control" placeholder="例如：初見室內設計 / 木白咖啡">
+                    <span class="form-error" id="error-company">商業專案請填寫公司或品牌名稱</span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="need-quote" class="form-label">是否需要正式報價單</label>
+                    <select id="need-quote" name="needQuote" class="form-control">
+                      <option value="是，請提供正式報價單">是，請提供正式報價單</option>
+                      <option value="否，先確認檔期與拍攝細節">否，先確認檔期與拍攝細節</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group form-group--full">
+                    <label for="tax-id" class="form-label">統一編號與發票抬頭（選填，稅外加 5%）</label>
+                    <input type="text" id="tax-id" name="taxId" class="form-control" placeholder="若需開立三聯式統一發票或勞報單可先填寫">
+                  </div>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <label for="client-notes" class="form-label">拍攝需求與補充說明</label>
+                  <textarea id="client-notes" name="clientNotes" class="form-control" placeholder="歡迎告訴我們拍攝用途（如 LinkedIn 履歷、紀念日外拍、約幾坪空間、店休時間或風格偏好）"></textarea>
+                </div>
+
+                <div class="form-group form-group--full">
+                  <button type="submit" class="btn btn--primary btn--full">產生預約詢價摘要</button>
+                </div>
+              </div>
+            </form>
+
+            <!-- 驗證通過後之預約摘要確認區塊 -->
+            <div class="booking-summary" id="booking-summary" aria-live="polite">
+              <h3 class="booking-summary__title">您的預約諮詢摘要已準備完成！</h3>
+              <p class="booking-summary__desc">請點擊下方按鈕一鍵複製內容，並傳送至 LINE 官方帳號 <strong>@shiguang</strong>，我們將於營業時間內儘快回覆檔期。</p>
+              <pre class="booking-summary__pre" id="summary-text"></pre>
+              <div class="booking-summary__actions">
+                <div class="booking-summary__btn-row">
+                  <button type="button" class="btn btn--primary" id="copy-summary-btn">一鍵複製完整詢價內容</button>
+                  <a href="https://line.me/R/ti/p/@shiguang" target="_blank" rel="noopener noreferrer" class="btn btn--outline">開啟 LINE 官方帳號（@shiguang）</a>
+                </div>
+                <p class="copy-feedback" id="copy-feedback"></p>
+                <a href="mailto:hello@shiguang-studio.tw" class="email-fallback-link" id="mailto-fallback">改以系統 Email 寄送詢價（hello@shiguang-studio.tw）</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">拾光影像工作室｜Shiguang Studio</p>
+          <p class="footer-text">台北市大同區／近捷運雙連站和中山站</p>
+          <p class="footer-text">週二至週日 10:00 – 19:00（週一公休｜外拍與商業專案依實際檔期彈性調整）</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">聯絡與社群</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@shiguang-studio.tw">官方 Email：hello@shiguang-studio.tw</a></li>
+            <li><span>Instagram：@shiguang.studio</span></li>
+            <li><span>LINE 官方帳號：@shiguang</span></li>
+            <li><a href="contact.html">前往線上預約諮詢表單 →</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">接案範圍與商業合作須知</h3>
+          <p class="footer-text"><strong>外縣市車馬費：</strong>桃園、新竹以南及宜花東地區，依高鐵標準車廂來回票價或自駕里程實報實銷酌收車馬費；若需跨夜拍攝，則另行報價住宿津貼。</p>
+          <p class="footer-text"><strong>商業合作與報帳：</strong>商業空間、品牌形象與企業團拍專案，皆可提供正式報價單、勞務報酬單或開立統一發票（稅外加 5%），歡迎行銷企劃與室內設計團隊來信索取完整服務簡介。</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 拾光影像工作室 Shiguang Studio. All Rights Reserved.</p>
+        <p>職場形象照・情侶寫真・商業空間攝影</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

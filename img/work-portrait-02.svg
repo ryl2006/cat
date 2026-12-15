@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="warmWall" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F4EF"/>
+      <stop offset="55%" stop-color="#EDE5D9"/>
+      <stop offset="100%" stop-color="#DFD2C2"/>
+    </linearGradient>
+    <linearGradient id="sunBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9EE" stop-opacity="0.88"/>
+      <stop offset="65%" stop-color="#E7C9A9" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#B57C52" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="terracottaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C99168"/>
+      <stop offset="100%" stop-color="#9A633C"/>
+    </linearGradient>
+    <linearGradient id="espressoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4A3F3A"/>
+      <stop offset="100%" stop-color="#2C2623"/>
+    </linearGradient>
+    <linearGradient id="goldenHour" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3DFC8"/>
+      <stop offset="50%" stop-color="#D7A77E"/>
+      <stop offset="100%" stop-color="#6B4F3E"/>
+    </linearGradient>
+    <radialGradient id="softGlow" cx="68%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#E9D5BE" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2C2623" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="#DED2C2"/>
+  <rect x="52" y="48" width="696" height="504" fill="#ECE4D8"/>
+  <circle cx="560" cy="180" r="190" fill="url(#softGlow)"/>
+  <ellipse cx="380" cy="220" rx="60" ry="74" fill="#4E3F36"/>
+  <path d="M235,600 C245,425 295,330 380,330 C465,330 520,425 530,600 Z" fill="url(#terracottaGrad)"/>
+</svg>
